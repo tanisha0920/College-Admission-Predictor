@@ -1,0 +1,257 @@
+%-------------------------
+% Resume in Latex
+% Author : Arkadeep Das, Manas Daruka, Ayush Sharma, Abhinav Gupta
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+\usepackage[most]{tcolorbox}
+\tcbset{
+	frame code={}
+	center title,
+	left=0pt,
+	right=0pt,
+	top=0pt,
+	bottom=0pt,
+	colback=gray!20,
+	colframe=white,
+	width=\dimexpr\textwidth\relax,
+	enlarge left by=-2mm,
+	boxsep=4pt,
+	arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{:\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1},\hspace{0.3mm}#2 & \textit{\small{#3}}
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#3}} \\
+        \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0.4mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+\newcommand{\resumeItemSimple}[1]{
+  \item[] -- #1 \vspace{-1.5mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+\newcommand{\name}{Tanisha Kumari}
+\newcommand{\course}{B.Tech - Computer Science and Engineering}
+\newcommand{\roll}{240101102}
+\newcommand{\phone}{7644988477}
+\newcommand{\emaila}{k.tanisha@iitg.ac.in}
+\newcommand{\emailb}{tanishakumari7261@gmail.com}
+\newcommand{\github}{GitHub}
+\newcommand{\linkedin}{LinkedIn}
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+\parbox{2.35cm}{%
+\includegraphics[width=2cm,clip]{iitg_logo.jpg}
+}\parbox{\dimexpr\linewidth-2.8cm\relax}{
+\begin{tabularx}{\linewidth}{L r}
+  \textbf{\LARGE \name} & +91-\phone\\
+  {Roll No. \roll} & \href{mailto:\emaila}{\emaila} \\
+  \course &  \href{mailto:\emailb}{\emailb}\\
+  {Indian Institute Of Technology Guwahati} &  \href{https://github.com/tanisha0920}{GitHub} $|$  \href{https://www.linkedin.com/in/tanisha-kumari-9a5549342}{\linkedin}
+\end{tabularx}
+}
+
+%-----------EDUCATION-----------------
+\section{Education}
+\setlength{\tabcolsep}{5pt}
+\small{\begin{tabularx}
+{\dimexpr\textwidth-3mm\relax}{|c|C|c|c|}
+  \hline
+  \textbf{Degree/Certificate } & \textbf{Institute/Board} & \textbf{CGPA/Percentage} & \textbf{Year}\\
+  \hline
+  B.Tech. Major & Indian Institute of Technology Guwahati & 7.00 (Current) & 2024-Present\\
+  \hline
+  Senior Secondary & CBSE Board & 93.2\% & 2022 \\
+  \hline
+  Secondary & CBSE Board & 97.2\% & 2020 \\
+  \hline
+\end{tabularx}}
+
+%-----------PROJECTS-----------------
+\section{Projects}
+\resumeSubHeadingListStart
+
+    \resumeProject
+      {TraceAI}
+      {CSEA Hackathon}
+      {June 2026}{\href{https://github.com/tanisha0920/TraceAI}{GitHub}}
+      \resumeItemListStart
+   \item {Built a \textbf{Python CLI} that wraps \textbf{Python/Node} runs, parses \textbf{stderr} stack traces, pulls \textbf{±10 lines} of source context, and streams \textbf{Gemini/OpenAI} diagnosis in the terminal via \textbf{Rich} panels.}
+    \item {Designed a \textbf{regex parser} for \textbf{Python, JavaScript, and Java} traces (incl. multi-error harnesses) with \textbf{pytest-verified 100\%} crash-site accuracy on broken test scripts.}
+    \item {Implemented \textbf{--autofix} via rule-based \textbf{heuristics + LLM JSON} patches (\textbf{ast.parse / node --check} validation, retry-to-green), plus \textbf{--deep} batch fixes and \textbf{--review} for post-success code review.}
+    \resumeItemListEnd
+
+\resumeProject
+      {Traffic Prediction using GNN}
+      {Personal Project}
+      {March 2026 - April 2026}{\href{https://github.com/tanisha0920/Traffic-Prediction-using-GNN}{GitHub}}
+      \resumeItemListStart
+  \item Built a \textbf{spatio-temporal GNN} combining \textbf{GCN} and \textbf{GRU} layers in \textbf{PyTorch Geometric} to model traffic flow across \textbf{207 sensor nodes} on the \textbf{METR-LA} road network graph.
+  \item Designed an end-to-end pipeline with \textbf{Z-score normalization}, \textbf{12-step input/output sequence generation}, and \textbf{70/10/20 train--validation--test splits}, converting adjacency matrices into \textbf{PyG graph datasets} for batched training.
+  \item Trained the model for \textbf{100 epochs} on \textbf{GPU (CUDA)} using \textbf{Adam optimization} and evaluated with \textbf{MAE} on denormalized predictions, achieving \textbf{$\sim$9.7 validation MAE} and \textbf{$\sim$11.1 test MAE} for multi-step speed forecasting.
+    \resumeItemListEnd
+
+    \resumeProject
+      {Car Damage Detection}
+      {Personal Project}
+      {Jan. 2026 - March 2026}
+      {\href{https://github.com/tanisha0920/Car-Damage-Detection}{Github}}
+        \resumeItemListStart
+  \item{Trained a \textbf{ResNet50 transfer-learning} model on \textbf{$\sim$1,700 vehicle images} across \textbf{6 damage classes} (front/rear $\times$ Normal, Crushed, Breakage), achieving \textbf{$\sim$80\% validation accuracy} for automated panel damage classification.}
+  \item{Built a \textbf{FastAPI} inference backend with an async \texttt{/predict} REST endpoint that accepts image uploads and returns damage labels in real time, using \textbf{PyTorch} preprocessing (224$\times$224 resize + ImageNet normalization).}
+  \item{Fine-tuned \textbf{ResNet50} by freezing the backbone, unfreezing \textbf{layer4}, and adding a \textbf{dropout-regularized fully connected head} to classify damage severity and location from a single car image.}
+    \resumeItemListEnd
+
+    \resumeProject
+      {College Admission Predictor}
+      {Personal Project}
+      {Sept. 2025 - Oct. 2025}
+      {\href{https://github.com/tanisha0920/College-Admission-Predictor}{Github}}
+        \resumeItemListStart
+         \item{Built an end-to-end \textbf{graduate admission prediction} pipeline in \textbf{Python} using \textbf{pandas}, \textbf{scikit-learn}, and \textbf{matplotlib} on a \textbf{500-record} applicant dataset.}
+    \item{Compared \textbf{Linear Regression}, \textbf{Lasso}, and \textbf{K-Nearest Neighbors} with \textbf{GridSearchCV} and \textbf{5-fold cross-validation}, selecting \textbf{Linear Regression} as the best model with \textbf{$R^2$ = 0.8214}.}
+    \item{Performed \textbf{EDA}, data cleaning (invalid value handling, feature renaming), and \textbf{80/20 train-test evaluation} to output probabilistic admission chances for sample applicant profiles.}
+         \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-4mm}
+
+\section{Technical Skills}
+ \resumeHeadingSkillStart
+  \resumeSubItem{Programming}
+    {Python, C++/C}
+    \resumeSubItem{Machine Learning}
+    {Supervised Learning, Regression, Classification, Feature Engineering, Model Evaluation, Computer Vision, Graph Neural Networks}
+    \resumeSubItem{Libraries}
+    {NumPy, Pandas, Scikit-learn, PyTorch, Matplotlib}
+    \resumeSubItem{Tools}{Jupyter Notebook, Git, GitHub}
+    \resumeSubItem{Database Management}
+    {MySQL, MongoDB}
+ \resumeHeadingSkillEnd
+
+\section{Key courses taken}
+\resumeHeadingSkillStart
+\resumeSubItem{Computer Science}
+ {DSA, DBMS, Computer Organization \& Architecture, Design \& Analysis of Algorithms, FLAT}
+\resumeSubItem{Mathematics}
+    {Linear Algebra, Calculus, Number Theory, Discrete Mathematics, Probability \& Random Processes }
+ \resumeHeadingSkillEnd
+
+\section{Positions of Responsibility}
+\resumeSubHeadingListStart
+\resumePOR{Finance Member}
+    {\href{https://www.navprayas.in/}{Navprayas}}
+    {2025 - Current}
+    \resumeItemSimple{Handled \textbf{budgeting \& financial management} and facilitated coordination between teams to ensure smooth events execution}
+\resumeSubHeadingListEnd
+\vspace{-2mm}
+
+\section{Achievements}
+\resumeSubHeadingListStart
+\resumePOR{AlgoUniversity DP Camp}
+{Featured in the Hall of Fame during IITG DP Camp led by a Codeforces Master.}
+{2026}
+\resumePOR{Google Student Ambassador}
+{Selected for Google's Gemini Student Ambassador Program 2026 to promote AI adoption on campus.}
+{2026}
+\resumePOR{Reliance Scholar}
+    {Recipient of merit-based Reliance Foundation Scholarship.}
+   {2024}
+\resumeSubHeadingListEnd
+\vspace{2mm}
+\hspace*{-3mm}\rule{1.035\textwidth}{0.1mm}
+
+%-------------------------------------------
+\end{document}
